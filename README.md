@@ -2,7 +2,7 @@
 
 Projeto Final de **Banco de Dados 2** (Projeto 2: CRUD + Pesquisas interativas).
 
-**Autor(es):** _Seu Nome_ (e _Nome da dupla_, se houver)
+**Autor(es):** Elisio Ferreira
 **Professor:** Wuldson Franco
 
 ---
@@ -120,7 +120,7 @@ O navegador abrirá em `http://localhost:8501`.
 ## 🧪 Roteiro de demonstração (apresentação)
 
 1. Mostrar o `banco.sql`: tabelas → triggers → procedures → views.
-2. No app, aba **Empréstimos > Registrar**: emprestar o livro *Harry Potter* (já está sem estoque) e mostrar o erro do **trigger**.
+2. No app, aba **Empréstimos > Registrar**: emprestar o livro *Estruturas de Dados e Algoritmos em Java* (já está sem estoque) e mostrar o erro do **trigger**.
 3. Devolver um empréstimo e mostrar na aba **Livros** que o estoque subiu sozinho (**trigger**).
 4. Mostrar o empréstimo **ATRASADO** na listagem (calculado pela **view**).
 5. Aba **Relatório personalizado**: escolher `vw_emprestimos_detalhados`, selecionar campos, filtrar por situação e exportar para Excel.
