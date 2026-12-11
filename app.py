@@ -25,9 +25,9 @@ def tabela(rows, **kw):
         st.info("Nenhum registro encontrado.")
 
 
-# ----------------------------------------------------------------------
+
 # Cabeçalho com indicadores (vindos das VIEWS)
-# ----------------------------------------------------------------------
+
 st.title("📚 BIBLIOTECA TECNOLOGICA")
 
 try:
@@ -139,9 +139,9 @@ with aba_livros:
                     st.error("Não é possível excluir: o livro possui empréstimos registrados.")
                     st.caption(db.error_message(e))
 
-# ======================================================================
-# ABA 2 - EMPRÉSTIMOS
-# ======================================================================
+
+#   EMPRÉSTIMOS
+
 with aba_emp:
     acao = st.radio("Ação", ["Listar", "Registrar", "Devolver", "Editar", "Excluir"],
                     horizontal=True, key="acao_emp")
@@ -230,9 +230,9 @@ with aba_emp:
                 except Exception as e:
                     mostrar_erro(e)
 
-# ======================================================================
-# ABA 3 - RELATÓRIO PERSONALIZADO
-# ======================================================================
+
+#  RELATÓRIO PERSONALIZADO
+
 with aba_rel:
     st.subheader("Monte seu relatório")
     st.caption("Escolha a tabela/view, os campos, filtros e ordenação. A consulta é "
