@@ -28,7 +28,7 @@ def tabela(rows, **kw):
 # ----------------------------------------------------------------------
 # Cabeçalho com indicadores (vindos das VIEWS)
 # ----------------------------------------------------------------------
-st.title("📚 SISTEMA BIBLIOTECARIO")
+st.title("📚 BIBLIOTECA TECNOLOGICA")
 
 try:
     resumo = db.fetch_all("SELECT * FROM vw_resumo_categoria")

@@ -231,11 +231,11 @@ INSERT INTO livros (titulo, autor, categoria, ano_publicacao, quantidade_total) 
 ('Harry Potter e a Pedra Filosofal', 'J. K. Rowling',         'Fantasia',  1997, 1),
 ('Pequeno Príncipe',                 'Antoine de Saint-Exupéry','Infantil',1943, 2);
 
-CALL sp_registrar_emprestimo(1, 'Ana Souza', 7);
-CALL sp_registrar_emprestimo(4, 'Carlos Lima', 14);
-CALL sp_registrar_emprestimo(9, 'Beatriz Alves', 7);
-CALL sp_registrar_emprestimo(7, 'Diego Martins', 7);
-CALL sp_registrar_emprestimo(8, 'Fernanda Rocha', 10);
+CALL sp_registrar_emprestimo(1, 'Wuldson Franco', 7);
+CALL sp_registrar_emprestimo(4, 'Messias Batista', 14);
+CALL sp_registrar_emprestimo(9, 'Niston Morais', 7);   ------ esgota o único exemplar   ------
+CALL sp_registrar_emprestimo(7, 'Priscila Almeida', 7);
+CALL sp_registrar_emprestimo(8, 'Fernanda Nobrega', 10);
 
 
 
